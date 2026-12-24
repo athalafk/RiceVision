@@ -17,7 +17,7 @@ python -m streamlit run app.py
 
 [Notebook pelatihan](notebooks/RiceVision_GrainSet.ipynb) membandingkan Linear SVM dan ConvNeXt V2 Atto. Tab **Eksperimen** menampilkan hasil 11 konfigurasi.
 
-Folder `paper_results` memuat hasil yang dipakai di laporan:
+Folder `results` memuat hasil yang dipakai di laporan:
 
 - `tables`: skor, prediksi, dan ukuran kualitas citra dalam CSV
 - `figures`: gambar hasil eksperimen
