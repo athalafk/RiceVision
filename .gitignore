@@ -94,3 +94,7 @@ Thumbs.db
 desktop.ini
 *.bak
 *.tmp
+
+# Published experiment outputs
+!/paper_results/tables/*.csv
+!/paper_results/figures/*.png
