@@ -1,0 +1,14 @@
+**
+!requirements.txt
+!requirements-cnn.txt
+!app.py
+!vision.py
+!smoke_test.py
+!style.css
+!metrics.json
+!.streamlit/config.toml
+!models/E[1-7].npz
+!models/E[89]_best.pt
+!models/E1[01]_best.pt
+!samples/[0-7].png
+!samples/source.json

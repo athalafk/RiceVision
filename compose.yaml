@@ -1,0 +1,16 @@
+name: ricevision
+services:
+  ricevision:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8531:8501"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    init: true
+    logging:
+      options:
+        max-size: "8m"
+        max-file: "3"
