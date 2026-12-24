@@ -1,0 +1,79 @@
+{
+  "protocol": "rice-v1",
+  "split_sha256": "ebb386e373b60d7a030dad78a5c8b4c55ea08f38d879faf308283aaffcda5092",
+  "seed": 42,
+  "labels": [
+    "NOR",
+    "F&S",
+    "SD",
+    "MY",
+    "AP",
+    "BN",
+    "UN",
+    "IM"
+  ],
+  "names": [
+    "Normal",
+    "Fusarium & shriveled",
+    "Sprouted",
+    "Moldy",
+    "Pest damage",
+    "Broken",
+    "Unripe",
+    "Impurities"
+  ],
+  "archive_index": "7652aa3d98946c7268dede05d847cd8c28c37b631007f5244e94b2b8534b7367",
+  "size": 224,
+  "hog_size": 128,
+  "bilateral": {
+    "d": 5,
+    "sigmaColor": 50,
+    "sigmaSpace": 50
+  },
+  "clahe": {
+    "clipLimit": 2.0,
+    "tileGridSize": [
+      8,
+      8
+    ]
+  },
+  "hog": {
+    "orientations": 9,
+    "pixels_per_cell": [
+      8,
+      8
+    ],
+    "cells_per_block": [
+      2,
+      2
+    ],
+    "block_norm": "L2-Hys",
+    "feature_vector": true
+  },
+  "treatments": {
+    "P0": "Original",
+    "P1": "Bilateral",
+    "P2": "CLAHE",
+    "P3": "Bilateral + CLAHE"
+  },
+  "noise_sigma": 15.0,
+  "qc_per_class": 50,
+  "bins": 256,
+  "svm_C": 1.0,
+  "net": "convnextv2_atto.fcmae_ft_in1k",
+  "lr": 0.0001,
+  "wd": 0.01,
+  "epochs": 20,
+  "patience": 4,
+  "batch": 64,
+  "amp": true,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "timm": "1.0.32",
+    "cv2": "4.14.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "skimage": "0.25.2"
+  }
+}

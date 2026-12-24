@@ -1,0 +1,9 @@
+experiment,file,actual,predicted,nonconstant_cam,subset,column
+E11,test/0_NOR/Grainset_rice_2022-04-13-17-50-28_3_p600s.png,NOR,NOR,True,Correct,1
+E11,test/2_SD/Grainset_rice_2021-04-17-08-31-37_2_p600s.png,SD,SD,True,Correct,2
+E11,test/0_NOR/Grainset_rice_2020-10-05-15-43-48_3_p600s.png,NOR,NOR,True,Correct,3
+E11,test/0_NOR/Grainset_rice_2021-11-23-14-44-32_1_p600s.png,NOR,NOR,True,Correct,4
+E11,test/0_NOR/Grainset_rice_2020-08-16-13-41-50_4_p600s.png,NOR,SD,True,Errors,1
+E11,test/6_UN/Grainset_rice_2021-05-07-20-19-24_3_p600s.png,UN,NOR,True,Errors,2
+E11,test/4_AP/Grainset_rice_2021-01-27-16-16-03_3_p600s.png,AP,F&S,True,Errors,3
+E11,test/0_NOR/Grainset_rice_2021-02-18-10-05-42_4_p600s.png,NOR,SD,True,Errors,4

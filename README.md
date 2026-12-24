@@ -21,7 +21,7 @@ Folder `results` memuat hasil yang dipakai di laporan:
 
 - `tables`: skor, prediksi, dan ukuran kualitas citra dalam CSV
 - `figures`: gambar hasil eksperimen
-- `mcnemar.py`: uji McNemar, dijalankan dengan `python paper_results/mcnemar.py`
+- `mcnemar.py`: uji McNemar, dijalankan dengan `python results/mcnemar.py`
 
 Tujuh model SVM siap digunakan. Untuk mengaktifkan ConvNeXt V2 Atto, instal dependensi dari `requirements-cnn.txt`, unduh checkpoint `E8_best.pt` hingga `E11_best.pt` dari [Releases](https://github.com/athalafk/RiceVision/releases) ke folder `models/`, lalu mulai ulang aplikasi.
 

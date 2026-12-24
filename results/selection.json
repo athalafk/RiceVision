@@ -1,0 +1,5 @@
+{
+  "svm": "E7",
+  "cnn": "E11",
+  "criterion": "highest validation macro F1; first on ties"
+}
